@@ -53,7 +53,7 @@ const lessonsData = {
             { id: 11, title: "Урок 11. Лассо", url: "https://forms.gle/7KyJgvFcGw8r5T8D7" },
             { id: 12, title: "Урок 12. Обработка изображений", url: "https://forms.gle/GTYRBfG2VtLa1pY26" },
             { id: 13, title: "Урок 13. Слои", url: "https://forms.gle/3xVPRPYvPGfsELhTA" },
-            { id: 14, title: "Урок 14. НЕТ ЗАДАНИЯ", url: "https://example.com/robot8-1" },
+            { id: 14, title: "Урок 14. Коллаж", url: "https://forms.gle/jUwkBNFMMBcTCige6" },
             { id: 15, title: "Урок 15. НЕТ ЗАДАНИЯ", url: "https://example.com/robot8-1" },
             { id: 16, title: "Урок 16. НЕТ ЗАДАНИЯ", url: "https://example.com/robot8-1" },
             { id: 17, title: "Урок 17. НЕТ ЗАДАНИЯ", url: "https://example.com/robot8-1" },
